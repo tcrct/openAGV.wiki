@@ -1,6 +1,8 @@
 # 1，概述
 > openAGV是一个基于openTCS进行二次封装的项目，基主要目的是为了将功能与业务分离，让业务逻辑代码独立于另一个项目，通过协议进行交互，实现一协议一服务的目的，降低耦合度，可以更加专注于业务方便的开发。也是我在学习openTCS的一个总结与理解，参考了duang框架的的流程结构，结合guice与hutool等第三方工具。以便业务扩展。
 
+![结构图](http://file.signetz.com/openagv/openAGV1.png)
+
 # 2，启动
 > openAGV的启动流程很简单，创建一个包含main方法的class类，例如dunag.java，在main方法里仅需要添加以下几行代码:
 
